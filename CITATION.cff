@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: Cite this release and Ellwanger and Snudden (2023) in The Energy Journal. The article and third-party
+  data retain their own terms.
+title: Forecasting Crude Oil Spot Prices with Futures
+type: software
+authors:
+- family-names: Ellwanger
+  given-names: Reinhard
+- family-names: Snudden
+  given-names: Stephen
+  affiliation: Wilfrid Laurier University
+  orcid: https://orcid.org/0000-0002-4033-3235
+version: 1.0.0
+date-released: '2026-12-20'
+repository-code: https://github.com/SSEconomics/crude-oil-futures
+abstract: Stata replication code, data and a spreadsheet example for forecasting monthly crude oil spot
+  prices with futures. The archive includes the original replication package and a simplified forecasting
+  example.
+keywords:
+- crude oil
+- futures
+- forecasting
+- Stata
+references:
+- type: article
+  title: Futures Prices are Useful Predictors of the Spot Price of Crude Oil
+  year: 2023
+  journal: The Energy Journal
+  doi: 10.5547/01956574.44.4.rell
+  authors:
+  - family-names: Ellwanger
+    given-names: Reinhard
+  - family-names: Snudden
+    given-names: Stephen
+    affiliation: Wilfrid Laurier University
+    orcid: https://orcid.org/0000-0002-4033-3235

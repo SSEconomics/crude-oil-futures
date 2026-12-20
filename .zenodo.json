@@ -1,0 +1,23 @@
+{
+  "title": "Forecasting Crude Oil Spot Prices with Futures",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Ellwanger, Reinhard"
+    },
+    {
+      "name": "Snudden, Stephen",
+      "affiliation": "Wilfrid Laurier University",
+      "orcid": "0000-0002-4033-3235"
+    }
+  ],
+  "description": "Stata replication code, data and a spreadsheet example for forecasting monthly crude oil spot prices with futures. The archive includes the original replication package and a simplified forecasting example.",
+  "keywords": [
+    "crude oil",
+    "futures",
+    "forecasting",
+    "Stata"
+  ],
+  "license": "other-closed",
+  "notes": "Cite this release and Ellwanger and Snudden (2023) in The Energy Journal. The article and third-party data retain their own terms. This archive does not grant a new license. Existing terms apply to each file."
+}

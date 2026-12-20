@@ -72,6 +72,9 @@ Columns H and I align the two forecasts with the target month. Columns J and K c
 
 ## Data and citation
 
+[Software v1.0.0](https://github.com/SSEconomics/crude-oil-futures/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+
+
 The study uses U.S. Energy Information Administration spot prices, daily futures prices from Haver, and U.S. CPI vintages from FRASER and the Federal Reserve Bank of Philadelphia. Section 3 of the paper describes the data and forecast evaluation. The article’s Creative Commons Attribution (CC BY) notice appears on page 65.
 
 For the futures-based forecasts, please cite Reinhard Ellwanger and Stephen Snudden (2023), “Futures Prices are Useful Predictors of the Spot Price of Crude Oil,” *The Energy Journal*, 44(4), 65–82. [DOI](https://doi.org/10.5547/01956574.44.4.rell)
