@@ -1,5 +1,7 @@
 # Futures Prices are Useful Predictors of the Spot Price of Crude Oil
 
+[![Zenodo DOI for all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.25465011.svg)](https://doi.org/10.5281/zenodo.25465011)
+
 Reinhard Ellwanger and Stephen Snudden (2023), *The Energy Journal*, 44(4), 65–82. [Read the paper](https://doi.org/10.5547/01956574.44.4.rell)
 
 Which futures price should you use to forecast next month’s average crude oil price? In Table 1, the one-month-ahead forecast of the real price of West Texas Intermediate (WTI) has a mean squared prediction error ratio of **0.59** using end-of-month prices and **1.00** using monthly averages. Both forecasts target the same monthly average and use the same no-change benchmark. The paper also finds that longer-dated futures became better predictors of spot prices after the mid-2000s.
@@ -72,7 +74,7 @@ Columns H and I align the two forecasts with the target month. Columns J and K c
 
 ## Data and citation
 
-[Software v1.0.0](https://github.com/SSEconomics/crude-oil-futures/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+Ellwanger, R. and Snudden, S. (2026). *Forecasting Crude Oil Spot Prices with Futures* ([v1.0.0](https://github.com/SSEconomics/crude-oil-futures/releases/tag/v1.0.0)) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.25465012> · [Citation file](CITATION.cff)
 
 
 The study uses U.S. Energy Information Administration spot prices, daily futures prices from Haver, and U.S. CPI vintages from FRASER and the Federal Reserve Bank of Philadelphia. Section 3 of the paper describes the data and forecast evaluation. The article’s Creative Commons Attribution (CC BY) notice appears on page 65.

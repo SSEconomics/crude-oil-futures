@@ -11,6 +11,8 @@ authors:
   affiliation: Wilfrid Laurier University
   orcid: https://orcid.org/0000-0002-4033-3235
 version: 1.0.0
+doi: "10.5281/zenodo.25465012"
+commit: "875a836762f412d49ff1db49597df879c6ab7755"
 date-released: '2026-12-20'
 repository-code: https://github.com/SSEconomics/crude-oil-futures
 abstract: Stata replication code, data and a spreadsheet example for forecasting monthly crude oil spot
